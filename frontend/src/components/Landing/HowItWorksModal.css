@@ -1,0 +1,71 @@
+.how-modal__badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.how-modal__title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.how-modal__subtitle {
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.how-modal__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.how-modal__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+}
+
+.how-modal__number {
+  position: absolute;
+  top: -18px;
+  left: 42px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.how-modal__icon {
+  min-width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.08);
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.how-modal__step h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.how-modal__step p {
+  font-size: 0.88rem;
+  color: #64748b;
+  line-height: 1.6;
+}
